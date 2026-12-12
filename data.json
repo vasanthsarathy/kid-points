@@ -299,8 +299,8 @@
         "l": {
           "points": 4,
           "cents": 1100,
-          "paid": false,
-          "paidOn": null
+          "paid": true,
+          "paidOn": "2026-12-12"
         },
         "m": {
           "points": 10,
