@@ -330,8 +330,8 @@
         "m": {
           "points": -20,
           "cents": 500,
-          "paid": false,
-          "paidOn": null
+          "paid": true,
+          "paidOn": "2026-12-12"
         }
       }
     }
