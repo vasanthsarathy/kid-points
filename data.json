@@ -318,8 +318,8 @@
         "e": {
           "points": -2,
           "cents": 950,
-          "paid": false,
-          "paidOn": null
+          "paid": true,
+          "paidOn": "2026-12-18"
         },
         "l": {
           "points": 0,
