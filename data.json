@@ -29,7 +29,7 @@
       "id": "m",
       "name": "Max",
       "emoji": "🐆",
-      "points": 0,
+      "points": 2,
       "best": 10,
       "streak": 0
     }
@@ -330,8 +330,8 @@
         "m": {
           "points": -5,
           "cents": 875,
-          "paid": false,
-          "paidOn": null
+          "paid": true,
+          "paidOn": "2026-12-19"
         }
       }
     }
