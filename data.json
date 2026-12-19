@@ -6,14 +6,14 @@
     "timezone": "America/New_York"
   },
   "cycle": {
-    "startDate": "2026-12-11"
+    "startDate": "2026-12-18"
   },
   "kids": [
     {
       "id": "e",
       "name": "Leah",
       "emoji": "🐈",
-      "points": -2,
+      "points": 0,
       "best": 16,
       "streak": 0
     },
@@ -29,37 +29,12 @@
       "id": "m",
       "name": "Max",
       "emoji": "🐆",
-      "points": -5,
+      "points": 0,
       "best": 10,
       "streak": 0
     }
   ],
   "payouts": [
-    {
-      "id": "2026-09-25",
-      "weekStart": "2026-09-18",
-      "weekEnd": "2026-09-24",
-      "kids": {
-        "e": {
-          "points": 3,
-          "cents": 1075,
-          "paid": true,
-          "paidOn": "2026-09-25"
-        },
-        "l": {
-          "points": 6,
-          "cents": 1150,
-          "paid": true,
-          "paidOn": "2026-09-25"
-        },
-        "m": {
-          "points": 7,
-          "cents": 1175,
-          "paid": true,
-          "paidOn": "2026-09-25"
-        }
-      }
-    },
     {
       "id": "2026-10-02",
       "weekStart": "2026-09-25",
@@ -332,6 +307,31 @@
           "cents": 500,
           "paid": true,
           "paidOn": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "2026-12-18",
+      "weekStart": "2026-12-11",
+      "weekEnd": "2026-12-17",
+      "kids": {
+        "e": {
+          "points": -2,
+          "cents": 950,
+          "paid": false,
+          "paidOn": null
+        },
+        "l": {
+          "points": 0,
+          "cents": 1000,
+          "paid": false,
+          "paidOn": null
+        },
+        "m": {
+          "points": -5,
+          "cents": 875,
+          "paid": false,
+          "paidOn": null
         }
       }
     }
