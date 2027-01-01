@@ -6,7 +6,7 @@
     "timezone": "America/New_York"
   },
   "cycle": {
-    "startDate": "2026-12-25"
+    "startDate": "2027-01-01"
   },
   "kids": [
     {
@@ -31,35 +31,10 @@
       "emoji": "🐆",
       "points": 0,
       "best": 10,
-      "streak": 1
+      "streak": 0
     }
   ],
   "payouts": [
-    {
-      "id": "2026-10-09",
-      "weekStart": "2026-10-02",
-      "weekEnd": "2026-10-08",
-      "kids": {
-        "e": {
-          "points": 16,
-          "cents": 1400,
-          "paid": true,
-          "paidOn": "2026-10-10"
-        },
-        "l": {
-          "points": 0,
-          "cents": 1000,
-          "paid": true,
-          "paidOn": "2026-10-10"
-        },
-        "m": {
-          "points": 1,
-          "cents": 1025,
-          "paid": true,
-          "paidOn": "2026-10-09"
-        }
-      }
-    },
     {
       "id": "2026-10-16",
       "weekStart": "2026-10-09",
@@ -330,6 +305,31 @@
         "m": {
           "points": 2,
           "cents": 1050,
+          "paid": false,
+          "paidOn": null
+        }
+      }
+    },
+    {
+      "id": "2027-01-01",
+      "weekStart": "2026-12-25",
+      "weekEnd": "2026-12-31",
+      "kids": {
+        "e": {
+          "points": 0,
+          "cents": 1000,
+          "paid": false,
+          "paidOn": null
+        },
+        "l": {
+          "points": 0,
+          "cents": 1000,
+          "paid": false,
+          "paidOn": null
+        },
+        "m": {
+          "points": 0,
+          "cents": 1000,
           "paid": false,
           "paidOn": null
         }
